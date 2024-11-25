@@ -4,5 +4,3 @@ Pour contribuer:
 
 - Vous pouvez poser vos questions, proposer vos idées ou faire vos remarques dans la partie discussion.
 - Les modalités de contributions techniques à la base de codes seront détaillées prochainement.
-
-Merci, et bonne lecture.
