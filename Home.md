@@ -25,3 +25,8 @@ Disposer d'un moteur de calcul commun est tout simplement le seul moyen d'assure
 
 Intégrer les scénarios de travaux n'apporte plus d'intérêt dès lors que l'évaluation des performances est centralisée. Pour N scenarios de travaux, nous aurons N simulations des performances mais toujours un seul audit de référence : celui qui atteste du dernier état énergétique connu du bâtiment.
 
+### Le modèle PCL est-il compatible avec les données de l'observatoire DPE-Audit ?
+
+Le modèle PCL enrichit le modèles DPE-Audit, et est par conséquent compatible avec ce dernier.
+
+A l'inverse, certaines données du modèle PCL n'étant pas intégrées dans le modèle DPE-Audit, un travail de reconstitution des données doit être réalisé. 
