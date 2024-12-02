@@ -12,6 +12,7 @@ Pour contribuer:
 - Auditeurs énergétiques et diagnosticiens
 - Accompagnateurs de la rénovation énergétique
 - Services de l'État
+- Editeurs de logiciels DPE-Audit
 
 ## Sources de référence
 
