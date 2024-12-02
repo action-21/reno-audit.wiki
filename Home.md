@@ -5,6 +5,43 @@ Pour contribuer:
 - Vous pouvez poser vos questions, proposer vos idées ou faire vos remarques dans la partie discussion.
 - Les modalités de contributions techniques à la base de codes seront détaillées prochainement.
 
+## Publics concernés
+
+- Propriétaires
+- Etudiants
+- Auditeurs énergétiques et diagnosticiens
+- Accompagnateurs de la rénovation énergétique
+- Services de l'État
+
+## Sources de référence
+
+### Méthode
+
+- [Arrêté du 8 octobre 2021 modifiant la méthode de calcul et les modalités d'établissement du diagnostic de performance énergétique](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044202205)
+
+  - [Notice explicative](https://www.ecologie.gouv.fr/sites/default/files/documents/notice_DPE.pdf)
+  - [Guide à l'attention des diagnostiqueurs](https://rt-re-batiment.developpement-durable.gouv.fr/IMG/pdf/v3_guidedpe.pdf)
+
+- [Arrêté du 31 mars 2021 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments à usage d'habitation en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043353335)
+
+#### Arrêtés réseau de chaleur
+
+- [Arrêté du 5 juillet 2024 modifiant l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation existants proposés à la vente en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049925781)
+
+- [Arrêté du 16 mars 2023 modifiant l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation existants proposés à la vente en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047329716)
+
+- [Arrêté du 21 octobre 2021 modifiant l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000044336238)
+
+### Modèle
+
+- [Modèle Dpe Audit](https://gitlab.com/observatoire-dpe/observatoire-dpe)
+
+- [Observatoire Dpe Audit](https://observatoire-dpe-audit.ademe.fr/)
+
+- [DPE Logements existants (depuis juillet 2021)](https://data.ademe.fr/datasets/dpe-v2-logements-existants)
+
+- [Audits énergétiques logement existants (depuis le 1 septembre 2023)](https://data.ademe.fr/datasets/audit-opendata)
+
 ## Questions fréquentes
 
 ### Pourquoi un nouveau modèle de données DPE-Audit ?
@@ -29,4 +66,8 @@ Intégrer les scénarios de travaux n'apporte plus d'intérêt dès lors que l'�
 
 Le modèle PCL enrichit le modèles DPE-Audit, et est par conséquent compatible avec ce dernier.
 
-A l'inverse, certaines données du modèle PCL n'étant pas intégrées dans le modèle DPE-Audit, un travail de reconstitution des données doit être réalisé. 
+A l'inverse, certaines données du modèle PCL n'étant pas intégrées dans le modèle DPE-Audit, un travail de reconstitution des données doit être réalisé.
+
+### Le moteur de performance respecte-t-il la méthode 3CL ?
+
+
