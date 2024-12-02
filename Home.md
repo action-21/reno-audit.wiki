@@ -70,4 +70,6 @@ A l'inverse, certaines données du modèle PCL n'étant pas intégrées dans le 
 
 ### Le moteur de performance respecte-t-il la méthode 3CL ?
 
+La méthode PCL est une **extension de la méthode 3CL** dans le sens ou elle est une implémentation de l'arrêté du 8 octobre 2021 modifiant la méthode de calcul et les modalités d’établissement du diagnostic de performance énergétique.
 
+Cependant, la méthode 3CL souffre de quelques imprécisions et incohérences auxquelles nous proposons des solutions intégrées au moteur de calcul.
