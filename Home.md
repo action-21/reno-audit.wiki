@@ -25,6 +25,8 @@ Pour contribuer:
 
 - [Arrêté du 31 mars 2021 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiments à usage d'habitation en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043353335)
 
+- [Arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments existants proposés à la vente en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000788395)
+
 #### Arrêtés réseau de chaleur
 
 - [Arrêté du 5 juillet 2024 modifiant l'arrêté du 15 septembre 2006 relatif au diagnostic de performance énergétique pour les bâtiments ou parties de bâtiment autres que d'habitation existants proposés à la vente en France métropolitaine](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049925781)
